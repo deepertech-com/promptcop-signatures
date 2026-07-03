@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PromptCop Signature",
+  "type": "object",
+  "required": [
+    "id",
+    "pattern",
+    "severity",
+    "description",
+    "tags",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "pattern": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "description": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "experimental",
+        "deprecated"
+      ]
+    },
+    "source": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    }
+  }
+}
